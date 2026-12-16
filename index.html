@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153bff">
+  <title>Joshua Alvarez — Core 1 Interaction, Fall 2026</title>
+  <link rel="icon" href="images/tinashe-star-logo-pink.svg">
+  <link rel="stylesheet" href="collection.css">
+  <script src="collection.js" defer></script>
+</head>
+<body>
+  <main class="flyer">
+    <h1 class="sr-only">Joshua Alvarez, Core 1 Interaction Lab, Fall 2026 collection</h1>
+
+    <!-- Each name and each little picture opens a project. -->
+    <nav class="lineup" aria-label="Choose a project">
+      <div class="row">
+        <button data-project="bag" aria-label="What’s in My Bag?"><b>W</b><span class="strip monkey">hat’s</span> in <span class="strip vinyl">my</span> b<span class="strip purse">ag?</span></button>
+      </div>
+      <div class="row">
+        <button data-project="kelela" aria-label="Kelela Live, Get Ready With Me"><b>K</b><span class="strip kel">elela</span><sup class="live">live</sup></button>
+        <span class="plus" aria-hidden="true">+</span>
+        <button data-project="tinashe" aria-label="Tinashe, Interactive Poster"><b>T</b><span class="strip tin">inashe</span></button>
+      </div>
+      <div class="row">
+        <button data-project="dolly" aria-label="Dolly Part-Time"><b>D</b><span class="strip dol">olly</span><sup class="shift">9–5</sup></button>
+        <button data-project="smileys" aria-label="Rainbow Smileys, Paint with CSS"><b>S</b><span class="strip smile">mileys</span><sup class="css">css</sup></button>
+      </div>
+    </nav>
+
+    <button class="scrap lighter" data-project="bag" aria-label="Paris and Nicole, What’s in My Bag?"></button>
+    <button class="scrap eyes" data-project="tinashe" aria-label="Tinashe poster"></button>
+    <button class="scrap lips" data-project="dolly" aria-label="Dolly’s desktop"></button>
+    <button class="scrap squares" data-project="smileys" aria-label="Paint with CSS">
+      <span></span><span></span><span></span>
+    </button>
+
+    <footer>
+      <span>Joshua <img src="images/tinashe-star-logo-pink.svg" alt=""> Alvarez</span>
+      <span>Core 1 Interaction Lab</span>
+      <span>Fall 2026</span>
+      <button data-project="all">All projects +</button>
+    </footer>
+  </main>
+
+  <!-- A single window can show one piece or the entire collection. -->
+  <dialog aria-labelledby="window-title">
+    <div class="bar">
+      <span id="window-title">Joshua Alvarez</span>
+      <button id="close" aria-label="Close project window" autofocus>×</button>
+    </div>
+    <div class="work">
+      <article id="bag">
+        <h2>What’s in My Bag?</h2>
+        <p>I turned the 13 things I carry between Yonkers and Parsons into a self-portrait you can click through.</p>
+        <a href="bag/index.html" target="_blank" rel="noopener">
+          <img class="screen" src="images/bag-remix.jpg" alt="My Monchhichi and the rest of my bag scattered across the New York skyline">
+          Open the interactive poster
+        </a>
+      </article>
+      <article id="kelela">
+        <h2>Get Ready With Me</h2>
+        <p>I broke down the ritual of getting ready for Kelela at Brooklyn Paramount into decisions someone else could make, from getting a ticket to getting out the door.</p>
+        <a href="https://www.figma.com/proto/HaDg21XQ9zbH6qbyHGATO9/Joshua_Alvarez_Kelela_Concert_GetReadyWithMe?node-id=1-100&amp;starting-point-node-id=1%3A100" target="_blank" rel="noopener">
+          <span class="photos">
+            <img src="images/kelela.png" alt="Kelela performing in blue light">
+            <img src="images/venue.jpg" alt="Brooklyn Paramount marquee">
+            <img src="images/silhouette.png" alt="Kelela in silhouette">
+          </span>
+          Play the Figma prototype
+        </a>
+        <a href="https://www.figma.com/design/HaDg21XQ9zbH6qbyHGATO9/Joshua_Alvarez_Kelela_Concert_GetReadyWithMe?m=auto&amp;t=zfTtSXO8kTm6qyWA-6" target="_blank" rel="noopener">Open the design file</a>
+      </article>
+      <article id="tinashe">
+        <h2>Interactive Poster</h2>
+        <p>I used the seven letters in Tinashe’s name as a tour schedule. Open the N and you get my stop, New York.</p>
+        <a href="https://alvaj011.github.io/tinashe-interactive-poster/" target="_blank" rel="noopener">
+          <img class="screen" src="images/tinashe.jpg" alt="Tinashe's interactive poster with the New York date open">
+          Open the poster
+        </a>
+      </article>
+      <article id="dolly">
+        <h2>Dolly Part-Time</h2>
+        <p>I used the browser clock to turn Dolly Parton’s “9 to 5” into a workday. The longer you stay on the clock, the less of her desktop you can see.</p>
+        <div class="pair">
+          <a href="dolly/index.html?time=09:00" target="_blank" rel="noopener"><img src="images/after-morning.jpg" alt="Dolly’s desktop at the beginning of the shift">9 AM</a>
+          <a href="dolly/index.html?time=16:59" target="_blank" rel="noopener"><img src="images/after-rush.jpg" alt="Overlapping alerts one minute before clocking out">4:59 PM</a>
+        </div>
+        <div class="times">
+          <a href="dolly/index.html" target="_blank" rel="noopener">Live clock</a>
+          <a href="dolly/index.html?time=12:00" target="_blank" rel="noopener">Noon</a>
+          <a href="dolly/index.html?time=15:00" target="_blank" rel="noopener">3 PM</a>
+          <a href="dolly/index.html?time=17:00" target="_blank" rel="noopener">5 PM</a>
+          <a href="dolly/index.html?time=17:10" target="_blank" rel="noopener">After hours</a>
+          <a href="dolly/index.html?replay=1" target="_blank" rel="noopener">Play the last 10 seconds</a>
+        </div>
+      </article>
+      <article id="smileys">
+        <h2>Rainbow Smileys</h2>
+        <p>For Paint With CSS, I drew one face in code and repeated it 72 times. Moving the colors over by one face at a time gave me diagonal stripes.</p>
+        <a href="https://alvaj011.github.io/rainbow-smileys/" target="_blank" rel="noopener">
+          <img class="screen" src="images/smiles.jpg" alt="A grid of smileys arranged in diagonal bands of color">
+          Open the CSS drawing
+        </a>
+      </article>
+    </div>
+    <div class="controls">
+      <button data-project="all">All projects</button>
+      <button id="next">Next project</button>
+    </div>
+  </dialog>
+</body>
+</html>

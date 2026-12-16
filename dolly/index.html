@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dolly Part-Time! • 9 to 5</title>
+    <link rel="icon" href="icons/hat.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="windows.css" />
+  </head>
+  <body>
+    <main id="desk">
+      <!-- Shortcuts on Dolly's desktop -->
+      <nav id="icons" aria-label="Desktop shortcuts">
+        <button id="computerIcon"><img src="icons/cs-display.png" alt="" />My Computer</button>
+        <button id="siteIcon"><img src="icons/ie.png" alt="" />Dolly Part-Time</button>
+        <button id="mailIcon"><img src="icons/mail.png" alt="" />Inbox</button>
+        <button id="photoIcon"><img src="icons/folder-images.png" alt="" />My Pictures</button>
+        <button id="musicIcon"><img src="icons/player.png" alt="" />Media Player</button>
+        <button id="paintIcon"><img src="icons/paint.svg" alt="" />Paint</button>
+        <button id="trashIcon"><img src="icons/user-trash-full.png" alt="" />Recycle Bin</button>
+      </nav>
+
+      <!-- The wallpaper for the end of the shift -->
+      <section id="freedom" hidden>
+        <div>
+          <small>5:00 PM ★ OUT OF OFFICE</small>
+          <h2>Clocked<br />out!</h2>
+          <p>Not my problem anymore.</p>
+          <button id="again">Work another shift</button>
+        </div>
+      </section>
+
+      <!-- Dolly's personal homepage -->
+      <section id="fansite" class="win program" aria-label="Dolly Part-Time">
+        <header data-icon="ie" data-title="Dolly Part-Time">
+          Dolly Part-Time! - Microsoft Internet Explorer
+        </header>
+        <div id="address">
+          <button id="back" title="Back" disabled><img src="icons/back.png" alt="Back" /></button>
+          <button id="forward" title="Forward" disabled>
+            <img src="icons/forward.png" alt="Forward" />
+          </button>
+          <button id="reload" title="Refresh">
+            <img src="icons/refresh.png" alt="Refresh" />
+          </button>
+          <button id="home" title="Home"><img src="icons/home.png" alt="Home" /></button>
+          <span>Address</span>
+          <div class="url">
+            <img src="icons/ie.png" alt="" /><span id="urlText"
+              >http://www.dollyparttime.com/</span
+            >
+          </div>
+          <button id="go">Go</button>
+        </div>
+
+        <div class="page">
+          <div class="mast">
+            <button class="logo" data-page="home">
+              Dolly<span>Part-Time</span><small>.com</small>
+            </button>
+            <div class="links">
+              <button data-page="home">Home</button>
+              <button data-page="gossip">Gossip</button>
+              <button data-page="photos">Photos</button>
+              <button data-page="guestbook">Guestbook</button>
+            </div>
+          </div>
+          <div class="ticker">
+            <div>
+              ★ &nbsp; WELCOME 2 DOLLY'S WORLD! &nbsp; ★ &nbsp; <span id="news"></span> &nbsp; ★
+              &nbsp; <button id="mailLink">YOU'VE GOT MAIL!</button> &nbsp; ♥ &nbsp; BEST VIEWED
+              ON COMPANY TIME &nbsp; ★
+            </div>
+          </div>
+
+          <div class="columns">
+            <div id="feature">
+              <div class="story" id="homePage">
+                <img src="pics/sequins.jpg" alt="Dolly Parton in a sparkling pink dress" />
+                <div aria-hidden="true" class="glint">✧ <small>✦</small></div>
+                <h1><i>Workin’</i>9 <em>to</em> 5</h1>
+                <button id="heroPlay" aria-label="Play 9 to 5"><span>▶</span> Listen in!</button>
+              </div>
+              <div id="gossipPage" class="story paper" hidden>
+                <h2>Office Gossip</h2>
+                <p class="byline">DOLLY'S DESK &nbsp; • &nbsp; <b id="gossipTime"></b></p>
+                <h3 id="salute"></h3>
+                <p id="advice"></p>
+                <button id="reply"></button>
+                <p><button id="readMail">Read Jolene’s e-mail</button></p>
+              </div>
+              <div id="photosPage" class="story paper" hidden>
+                <h2>My scrapbook</h2>
+                <div id="scrapbook"></div>
+              </div>
+              <div id="guestbookPage" class="story paper" hidden>
+                <h2>Sign my guestbook!</h2>
+                <form id="sign">
+                  <label>Screen name<input id="nickname" maxlength="32" required /></label>
+                  <label
+                    >Leave Dolly a note<textarea
+                      id="noteText"
+                      rows="2"
+                      maxlength="170"
+                      required
+                    ></textarea>
+                  </label>
+                  <button>Sign it!</button> <small id="saved">Saved in this browser</small>
+                </form>
+                <div id="entries"></div>
+              </div>
+            </div>
+            <aside>
+              <div class="tracker">
+                <h2>★ SHIFT TRACKER ★</h2>
+                <div class="timebox">
+                  TIME UNTIL FREEDOM
+                  <div id="digits" role="timer"></div>
+                </div>
+                <div class="line">Will to work <b id="will"></b></div>
+                <div class="meter"><div id="charge"></div></div>
+                <div class="line">Earnings <b id="money"></b></div>
+                <button id="status" title="Change the time"></button>
+              </div>
+              <button id="ad">
+                <img src="pics/green.jpg" alt="" />
+                <span id="offer">WIN A<br />WIG!</span><b id="claim">ENTER NOW!</b>
+              </button>
+            </aside>
+          </div>
+          <div class="footer">
+            <span>♥ You are visitor # <b>0 0 9 2 0 0 5</b></span
+            ><button id="quitIcon">I Quit!</button><button id="about">About this site</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- The resignation letter is a real drawing canvas. -->
+      <section class="win program" id="paint" aria-label="Paint">
+        <header data-icon="paint" data-title="Paint">resignation.bmp - Paint</header>
+        <div class="paintMenu">
+          <button id="saveArt">Save</button><button id="undo">Undo</button>
+          <button id="clearArt">Clear</button><button id="resetArt">Reset</button>
+        </div>
+        <div class="artboard">
+          <div class="tools" aria-label="Drawing tools">
+            <button id="pencil" title="Pencil" aria-label="Pencil">✎</button>
+            <button id="brush" title="Brush" aria-label="Brush">🖌</button>
+            <button id="eraser" title="Eraser" aria-label="Eraser"><span></span></button>
+            <button id="line" title="Line" aria-label="Line">╱</button>
+            <button id="rect" title="Rectangle" aria-label="Rectangle">▭</button>
+            <button id="circle" title="Ellipse" aria-label="Ellipse">◯</button>
+            <button id="heart" title="Heart stamp" aria-label="Heart stamp">♥</button>
+            <button id="star" title="Star stamp" aria-label="Star stamp">★</button>
+          </div>
+          <canvas
+            id="drawing"
+            width="680"
+            height="365"
+            aria-label="Draw on Dolly's resignation letter"
+          ></canvas>
+        </div>
+        <div id="palette">
+          <i></i>
+          <div id="swatches"></div>
+        </div>
+      </section>
+
+      <!-- The workday and the audio have separate controls. -->
+      <section class="win program" id="player" aria-label="Media Player">
+        <header data-icon="player" data-title="Media Player">Windows Media Player</header>
+        <div class="stereo">
+          <div class="song">
+            <img src="pics/album.jpg" alt="9 to 5 and Odd Jobs album art" />
+            <div class="songInfo">
+              <small id="playState">NOW PLAYING</small>
+              <strong>9 to 5</strong>
+              <span>Dolly Parton</span>
+              <div class="visualizer" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="scrub">
+            <label for="shiftSlider">Workday</label
+            ><input
+              id="shiftSlider"
+              type="range"
+              min="540"
+              max="1020"
+              step="1"
+              value="540"
+              aria-label="Set time from 9 AM to 5 PM"
+            />
+            <b id="shiftLabel">9 AM</b>
+          </div>
+          <div class="controls">
+            <button id="play" aria-label="Play preview" title="Play preview">▶</button>
+            <button id="stop" aria-label="Stop preview" title="Stop preview">■</button>
+            <button id="repeat" aria-label="Repeat preview" aria-pressed="false" title="Repeat">
+              ↻
+            </button>
+            <button id="mute" aria-label="Mute music" title="Mute music">
+              <img src="icons/sound.svg" alt="" />
+            </button>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="70"
+              id="volume"
+              aria-label="Music volume"
+            />
+            <span id="elapsed">0:00</span>
+          </div>
+          <a
+            class="apple"
+            href="https://music.apple.com/us/album/9-to-5/273166232?i=273166378"
+            target="_blank"
+            rel="noopener"
+            >Preview from Apple Music · Hear the full song</a
+          >
+        </div>
+        <audio
+          id="track"
+          preload="none"
+          src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/f5/51/3df5513f-d143-3d14-e341-e198b6804605/mzaf_11966397977289304830.plus.aac.p.m4a"
+        ></audio>
+      </section>
+    </main>
+    <!-- Pop-ups and the bottom taskbar -->
+    <div id="rain" aria-hidden="true"></div>
+    <div id="windows"></div>
+    <div id="menu" hidden class="bevel">
+      <div class="spine">Dolly XP</div>
+      <div id="links"></div>
+    </div>
+    <nav class="bar" aria-label="Taskbar">
+      <button class="bevel" id="start" aria-expanded="false">
+        <img class="pixel" src="icons/start-here.png" alt="" />start
+      </button>
+      <div id="tasks"></div>
+      <div class="tray">
+        <button id="sound" aria-label="Turn on sound effects">
+          <img class="pixel" src="icons/sound.svg" alt="" />
+        </button>
+        <button id="clockButton" aria-expanded="false" aria-controls="show">
+          <span id="mode">Set time</span><b id="time"></b>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Click the clock to type a time. Shift + P opens the same window. -->
+    <section id="show" class="win" hidden aria-label="Change time">
+      <header data-icon="clock">Set time</header>
+      <form id="timeForm">
+        <label for="customTime">Choose a time</label>
+        <div class="setRow">
+          <input id="customTime" type="time" required />
+          <button class="bevel" type="submit">Set time</button>
+        </div>
+        <p id="clockHelp">Manual time stays fixed until you switch back to live time.</p>
+        <button type="button" class="bevel" id="live">Use live time</button>
+      </form>
+      <details id="presentation">
+        <summary>Presentation mode</summary>
+        <div id="times">
+          <button class="bevel" value="09:00">9 AM</button>
+          <button class="bevel" value="11:00">11 AM</button>
+          <button class="bevel" value="12:00">Noon</button>
+          <button class="bevel" value="14:00">2 PM</button>
+          <button class="bevel" value="15:00">3 PM</button>
+          <button class="bevel" value="16:59">4:59 PM</button>
+          <button class="bevel" value="17:00">5 PM</button>
+          <button class="bevel" value="17:10">After hours</button>
+        </div>
+        <button class="bevel" id="demo">Play full shift</button>
+      </details>
+    </section>
+    <script src="credits.js"></script>
+    <script src="windows.js"></script>
+    <script src="office.js"></script>
+    <script src="fansite.js"></script>
+    <script src="paint.js"></script>
+    <script src="player.js"></script>
+    <script src="clock.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+WHAT’S IN MY BAG?  /  Joshua Alvarez
+Interactive poster • project 1 revision
+
+Open this folder in VS Code. Double-click index.html to see the poster in your browser.
+After you save changes in VS Code, refresh the browser. No install or server needed.
+
+Try changing one story first
+  In index.html find id="story2". Change the paragraph between <p> and </p>.
+  Each caption is an editable first-person draft. Check every detail and change
+  the wording to match how you would tell it to a friend.
+  The button under each note links it to a second object by number.
+
+Move the stickers
+  In objects.css, each .s number is a position. Change left, top or rotate.
+  .s2 is the big spot. The rules underneath size the actual object inside its
+  transparent image. cqw and cqh measure 1% of the spot's width and height.
+  poster.css controls type, colors, illustrations, boxes and layout on phones.
+  The two SVG filters at the top of index.html expand the silhouette of each
+  cutout and layer the original image back over it to make the sticker border.
+
+How a click works
+  Each object and its story share a number. The Telfar is item1 and story1.
+  In bag.js, current remembers which item is big. pick(1) finds the current
+  button and the Telfar, saves their two spots, and moves each button into
+  the other's spot with append(). Then it hides the old story and shows story1.
+  Clicking the large object again scrolls the story into view.
+  surprise() jumps forward 1 to 12 places and wraps around at 13 using %.
+  This keeps the same item from appearing twice in a row.
+  Try pressing the rooster. Refresh to restore the original arrangement.
+
+Process
+  Joshua supplied the original bag project, visual references and direction.
+  ChatGPT helped develop this revision, wrote the HTML, CSS and JavaScript,
+  drafted the captions from project material and personal context, and tested
+  the interactions. Review the captions and code before presenting it.
+  To keep the first version intact, use a separate folder for this version.
+  Keep the file names and the photos and stickers folders together.
+
+Credits
+Object photos and original project  https://alvaj011.github.io/whats-in-my-bag/
+NYC backdrop via Museum of Fine Arts, Boston
+https://www.mfa.org/event/travel-opportunity-new-york-city-0
+https://d1nn9x4fgzyvn4.cloudfront.net/2019-06/aerial-architecture-blue-sky-466685_4x3.jpg
+Dancing baby GIF, creator unverified
+https://i.pinimg.com/originals/48/a7/6b/48a76bca22863c3c88444dfaed765ed0.gif
+Check permission for the city image and GIF or substitute your own before public use.
+Microsoft Fluent Emoji (MIT, see stickers/LICENSE)
+https://github.com/microsoft/fluentui-emoji
+Roboto Condensed (SIL Open Font License, see OFL.txt)
+https://github.com/google/fonts/tree/main/ofl/robotocondensed
